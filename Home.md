@@ -1,4 +1,4 @@
 Welcome to the ProjectUni wiki!
 
 Pagine disponibili.
-* [Pagina 2]
+* [[Pagina 2]]
