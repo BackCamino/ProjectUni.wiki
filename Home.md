@@ -7,5 +7,5 @@ Con il passare delle giornate e in base ai diversi task il giocatore acquisterà
 
 ## 
 - [Funzionalità implementate](Funzionalità-Implementate)
-- Responsabilità delle classi
-- Utilizzo AI
+- [Responsabilità delle classi](Responsabilità-delle-classi)
+- [Utilizzo AI](Utilizzo-AI)
