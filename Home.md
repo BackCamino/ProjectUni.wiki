@@ -6,6 +6,6 @@ ProjectUni è gioco sviluppato in java dotato di interfaccia grafica che permett
 Con il passare delle giornate e in base ai diversi task il giocatore acquisterà conoscenza che utilizzerà per il superamento dell'esame. 
 
 ## 
-- [Funzionalità implementate](/Funzionalità implementate)
+- [Funzionalità implementate](Funzionalità Implementate)
 - Responsabilità delle classi
 - Utilizzo AI
