@@ -7,6 +7,13 @@ Il model è diviso in più sotto-package per migliorare la lettura del codice, l
 Ci sono classi per la gestioni di una carriera universitaria di uno studente, nel progetto viene poco gestita in quanto si tratta di un alpha e si svolge un solo esame. Le classi saranno più utili per nuove introduzioni di funzionalità.
 ## Consequences
 Contiene la classi e le interfacce che servono per gestire e creare delle conseguenze. Le conseguenze sono qualcosa che vengono generate dopo una particolare azione e che modificano gli stati di altre. Sono state ideate due interfacce  `ConsequenceGenerator`, `ConsequencesApplier`, che offrono la capacità a chi le implementa di generare e applicare le conseguenze.
+## Exam 
+Contiene un interfaccia e una implementazione generica che raffigurano un esame, in questo stato dell'applicativo servono solo per indicare se l'esame può essere superato o meno. La capacità di dire se un esame è superato è stata affidata all'esame stesso in quanto lui sa le modalità e caratteristiche che servono per superarlo.
+## Resource
+Contiene degli oggetti che rappresentano risorse e valori che si sanno incrementare o decrementare per un determinato valore.
+L'interfaccia `Resource` serve per non dipendere dalle astrazioni, essa dipende e implementa un `ValueAdjustable` un interfaccia che offre i comportamenti per incrementare un determinato valore. L'idea è che ci sono diverse risorse e hanno comportamenti diversi, utilizzando e implementando queste classi si potrà pensare a nuove risorse non previste al momento.
+## Statistics
+Per le statistiche dei valori prepostati che offrono dei privilegi futuri ai giocatori studenti. Per rispettare i principi soprattuto SOLID soprattutto l'OCP è stato ideato un factory per la creazione delle statistiche in base alla classe. In questo modo si potranno ideare e creare nuove classi future
 
 
  `
