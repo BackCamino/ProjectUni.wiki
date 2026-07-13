@@ -14,6 +14,13 @@ Contiene degli oggetti che rappresentano risorse e valori che si sanno increment
 L'interfaccia `Resource` serve per non dipendere dalle astrazioni, essa dipende e implementa un `ValueAdjustable` un interfaccia che offre i comportamenti per incrementare un determinato valore. L'idea è che ci sono diverse risorse e hanno comportamenti diversi, utilizzando e implementando queste classi si potrà pensare a nuove risorse non previste al momento.
 ## Statistics
 Per le statistiche dei valori prepostati che offrono dei privilegi futuri ai giocatori studenti. Per rispettare i principi soprattuto SOLID soprattutto l'OCP è stato ideato un factory per la creazione delle statistiche in base alla classe. In questo modo si potranno ideare e creare nuove classi future
-
-
- `
+## student 
+Contiene le classi per la creazione di studenti e per la rappresentazioni degli studenti, son state pensate come interfacce per permettere in futuro di esserci diversi tipi di studenti, per esempio  `BotStudent`. Le implementazioni di queste interfacce attualmente rappresentato uno studente giocatore utilizzato nel gioco.
+## Task 
+Contiene tutto ciò che per il momento può rappresentare un task, ci sono più implementazioni.  `TaskUniversity` rappresenta un task collegato all'ambito accademico. L'interfaccia `Task` estende l'interfaccia 'ConsequenceGenerator' possedendo cosi la capacità di creare delle conseguenze in base ai propri dati. 
+## Game
+La classe `Game` rappresenta il gioco in corso, ha uno studente e possiede il tempo. Ha il compito e la responsabilità di rappresentare lo stato della partita.
+#View 
+Il package view contiene le classi controller dei file `FXML`. Oltre alle classi generiche per la gestione delle scene sono state ideate delle interfacce `Navigator` offre la possibilità di navigare all'interno delle diverse scene, `HasNavigator` indica che il controllerView che implementerà questa interfaccia è dotata di un Navigator. Allo stesso modo l'interfaccia `HasGameEngine` indica che il controllerView è dotato della classe `GameEngine`
+# Persistence 
+Il package persistence contiene attualmente un ulteriore sotto-package DOM dove sono inserire le due classi per la gestione della lettura e il caricamento di Course e Task nell'applicativo da file.
